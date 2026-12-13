@@ -1,6 +1,8 @@
 # Arena-of-Nations-Demo
 **Arena of Nations: 32-bit Prologue**
 
+**Content Warning: This game contains mature subject matter and is intended for adult audiences only. (18+)**
+
 **Important! Read this before playing!**
 
 This game is tested to work on Windows 11 with the RPG Maker VX Ace RTP installed. Amazing Lex Productions does not guarantee playability on other operating systems.
