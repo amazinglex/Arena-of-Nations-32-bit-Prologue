@@ -5,6 +5,7 @@
 This game is tested to work on Windows 11 with the RPG Maker VX Ace RTP installed. Amazing Lex Productions does not guarantee playability on other operating systems.
 
 **Installation**
+
 If you have the RPG Maker VX Ace RTP installed:
    1. Unzip game files
    2. Launch Game.exe
@@ -14,6 +15,7 @@ If you do not have the RPG Maker VX Ace RTP installed:
    3. Launch Game.exe
 
 **Credits**
+
 Produced by AmazingLex
 Original story by AmazingLex
 Special thanks to ClearCrossroads
