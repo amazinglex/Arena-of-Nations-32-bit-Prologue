@@ -1,5 +1,5 @@
 # Arena-of-Nations-Demo
-**Arena of Nations: 32-bit *Prologue***
+**Arena of Nations: 32-bit Prologue**
 
 **Important! Read this before playing!**
 
