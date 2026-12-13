@@ -2,6 +2,7 @@
 **Arena of Nations: 32-bit *Prologue***
 
 **Important! Read this before playing!**
+
 This game is tested to work on Windows 11 with the RPG Maker VX Ace RTP installed. Amazing Lex Productions does not guarantee playability on other operating systems.
 
 **Installation**
@@ -17,7 +18,9 @@ If you do not have the RPG Maker VX Ace RTP installed:
 **Credits**
 
 Produced by AmazingLex
+
 Original story by AmazingLex
+
 Special thanks to ClearCrossroads
 
 
