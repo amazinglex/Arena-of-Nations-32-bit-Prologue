@@ -1,4 +1,4 @@
-# Arena of Nations 32-bit Prologue
+# Arena of Nations: 32-bit Prologue
 
 **Content Warning: This game contains mature subject matter and is intended for adult audiences only. (18+)**
 
