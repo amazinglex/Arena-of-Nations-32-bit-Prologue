@@ -26,6 +26,7 @@ Original story by AmazingLex
 
 Special thanks to ClearCrossroads
 
+No generative AI was used in the making of this game.
 
 Licence: ©Gotcha Gotcha Games Inc./YOJI OJIMA 2020
 
